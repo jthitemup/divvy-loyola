@@ -9,12 +9,13 @@
 - Diagnosed problems, such as GitHub's unreliable 15-minute schedule and a notebook that ran out of memory in Colab, and proposed the fixes.
 
 ## What the team did
+Jonathan Afari Takyi, Nick Zureikat and Daniel Messeh worked on every part together. We chose to use AI to work faster and more accurately, because we wanted a strong, working app.
+
 - Chose the problem and the app path, and approved each design decision.
 - Created and owns the GitHub repository and turned on GitHub Pages; set up the accounts and secrets (Discord webhook).
 - Ran the notebooks in Google Colab and reviewed the results.
 - Reviewed and edited every document before submission, and prepared and gave the presentation.
 
-<!-- TEAM: edit the two lists above so they match exactly what each of you did. -->
 
 ## How we checked the AI's work
 - Every number in our documents comes from code output in the notebooks or from a cited source, not from the AI's memory.

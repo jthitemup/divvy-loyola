@@ -4,7 +4,7 @@
 
 A phone-friendly web app that tells Loyola University Chicago riders, **before they leave**, the chance their Divvy station will be **empty 30 minutes from now**, plus the closest backup station and how many dockless e-bikes are nearby. It updates every 15 minutes from Divvy's live data.
 
-Built by Jonathan Afari Takyi, Nick, and Daniel for our data project (Fall 2026). Not affiliated with Divvy, Lyft, or the City of Chicago.
+Built by Jonathan Afari Takyi, Nick Zureikat, and Daniel Messeh for our data project (Fall 2026). Not affiliated with Divvy, Lyft, or the City of Chicago.
 
 <p>
   <img src="docs/img/app_home.png" alt="Station list near Loyola with bikes, open docks, walking time and empty-risk badges" width="300">
