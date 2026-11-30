@@ -25,7 +25,7 @@ Built by Jonathan Afari Takyi, Nick, and Daniel for our data project (Fall 2026)
 - the nearest low-risk backup station and walking directions
 - dockless e-bikes within a 10-minute walk
 
-**Alerts:** an [RSS feed](https://jthitemup.github.io/divvy-loyola/feed.xml) and (when the team's Discord webhook is set) Discord posts whenever a station near campus that still has bikes reaches a 20%+ chance of running empty.
+**Alerts:** an [RSS feed](https://jthitemup.github.io/divvy-loyola/feed.xml) and [Discord alerts](https://discord.gg/QPs29s6hkc) post whenever a station near campus that still has bikes reaches a 20%+ chance of running empty.
 
 ## How it works
 
