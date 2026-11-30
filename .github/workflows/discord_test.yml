@@ -1,0 +1,33 @@
+# Sends one test message to the Discord alerts channel, using the current live scores.
+# Actions tab > "Test Discord alert" > Run workflow.
+name: Test Discord alert
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post test alert
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          url = os.environ.get("DISCORD_WEBHOOK", "").strip()
+          if not url:
+              raise SystemExit("DISCORD_WEBHOOK secret is not set")
+          d = json.load(open("docs/data/live.json"))
+          near = sorted([s for s in d["stations"] if s["km"] <= 1.5 and s["renting"]], key=lambda s: -(s["risk"] or 0))[:3]
+          lines = [f"**{s['name']}**: {s['bikes']} bike(s), {round(100*(s['risk'] or 0))}% chance empty in 30 min" for s in near]
+          msg = ("Test alert from Bike Check Loyola (data as of " + d["updated_utc"] + " UTC). "
+                 "Highest-risk stations near campus right now:\n" + "\n".join(lines) +
+                 "\nhttps://jthitemup.github.io/divvy-loyola/")
+          req = urllib.request.Request(url, data=json.dumps({"username": "Divvy Loyola", "content": msg}).encode(),
+                                       headers={"Content-Type": "application/json", "User-Agent": "divvy-loyola"})
+          urllib.request.urlopen(req, timeout=20)
+          print("sent")
+          PY
