@@ -99,6 +99,12 @@ hours = pd.date_range(first_day, trips.started_at.max().floor("h"), freq="h")
 panel = pd.MultiIndex.from_product([stations, hours], names=["station", "hour"]).to_frame(index=False)
 panel = panel.merge(dep.rename("dep").reset_index(), how="left").merge(arr.rename("arr").reset_index(), how="left")
 panel[["dep", "arr"]] = panel[["dep", "arr"]].fillna(0).astype("int16")
+panel["station"] = panel.station.astype("category")  # store each name once: saves a lot of memory
+
+# Free the raw trip tables; everything below works from the panel. Keeps free Colab (about 12 GB RAM) from crashing.
+import gc
+del trips, dep_rows, arr_rows, dep, arr
+gc.collect()
 print(f"{len(stations):,} stations x {len(hours):,} hours = {len(panel):,} rows")''')
 
 md("""## 5. Weather
