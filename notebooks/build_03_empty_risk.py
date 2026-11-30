@@ -47,9 +47,12 @@ md("""## 2. Load our live snapshots
 `load_snapshots` keeps only real docking stations. Public Racks have no docks, so "empty" means nothing for them; in our first
 snapshot they were 766 of the 871 "empty" stations and would have made the model look far better than it is.
 We also keep only stations that are open for rentals.""")
-code('''snaps = load_snapshots(ROOT / "data")
+code('''# Read every saved snapshot; load_snapshots drops Public Racks and test stations (see features.py).
+snaps = load_snapshots(ROOT / "data")
+# A station that is closed for rentals cannot be "empty" in the way a rider cares about, so we leave those rows out.
 snaps = snaps[snaps.is_renting == 1]
 times = pd.Series(sorted(snaps.t.unique()))
+# Show any missing snapshots openly, so gaps are visible rather than silently filled.
 gaps = times.diff()
 print(f"{len(snaps):,} station snapshots | {snaps.station_id.nunique():,} docking stations | {len(times):,} snapshot times")
 print(f"From {times.min():%b %d %H:%M} to {times.max():%b %d %H:%M} UTC")
@@ -59,7 +62,9 @@ print(pd.DataFrame({"after": times[gaps > pd.Timedelta("16min")], "gap": gaps[ga
 md("""## 3. Features and the answer key
 Each row is one station at one snapshot time. The answer key (`empty_future`) is whether that same station had 0 bikes in the
 snapshot exactly 30 minutes later. Rows without that later snapshot are dropped rather than guessed.""")
-code('''profile = pd.read_csv(ART / "station_profile.csv.gz")
+code('''# Layer 1 output: each station's usual pickups and returns by hour, learned from June to October trips.
+profile = pd.read_csv(ART / "station_profile.csv.gz")
+# Same feature code the live app uses, so training and live predictions can never drift apart.
 data = add_label(build_features(snaps, profile))
 print(f"{len(data):,} labeled rows | empty 30 min later: {data.empty_future.mean():.2%}")
 print(f"Stations matched to a Layer 1 trip-history profile: {data.dep_avg.notna().mean():.0%} of rows")
@@ -67,7 +72,8 @@ print("Features:", FEATURES)''')
 
 md("""### How sticky is "empty"?
 Before modeling, the simplest possible rules. If they already do well, the model has to earn its place.""")
-code('''for label, mask in [("empty now", data.bikes == 0), ("1 bike now", data.bikes == 1),
+code('''# Before any model: how often does each simple situation end up empty 30 minutes later?
+for label, mask in [("empty now", data.bikes == 0), ("1 bike now", data.bikes == 1),
                     ("2 bikes now", data.bikes == 2), ("3+ bikes now", data.bikes >= 3)]:
     print(f"{label:12s}: {data.loc[mask, 'empty_future'].mean():6.1%} are empty 30 min later  ({mask.sum():,} rows)")''')
 md("""An empty station is almost always still empty 30 minutes later, so "empty now means empty later" is a strong rule.
@@ -82,8 +88,11 @@ train, test = data[data.t < SPLIT], data[data.t >= SPLIT]
 print(f"Train: {len(train):,} rows ({train.t.min():%b %d} to {train.t.max():%b %d})")
 print(f"Test:  {len(test):,} rows ({test.t.min():%b %d} to {test.t.max():%b %d %H:%M} UTC)")
 
+# Gradient-boosted trees: handles blanks (e.g. a missed snapshot) natively and captures interactions like
+# "few bikes AND a busy commuter hour" without us hand-writing rules.
 model = HistGradientBoostingClassifier(max_iter=300, learning_rate=0.06, max_leaf_nodes=63, random_state=0)
 model.fit(train[FEATURES], train.empty_future)
+# Probability of "empty in 30 minutes" for every held-out row.
 p = model.predict_proba(test[FEATURES])[:, 1]
 y = test.empty_future.values''')
 
@@ -95,6 +104,7 @@ code('''persist = (test.bikes == 0).astype(float).values   # rule 1: empty now -
 low = (1 / (test.bikes + 1)).values                  # rule 2: fewer bikes -> more risk
 has_bikes = (test.bikes > 0).values
 
+# Both metrics only need a ranking score, so the simple rules can be scored the same way as the model.
 def scores(y, s):
     return {"ROC AUC": roc_auc_score(y, s), "Avg precision": average_precision_score(y, s)}
 
@@ -126,7 +136,8 @@ plt.tight_layout(); plt.show()''')
 md("""## 6. Can we trust the percentages?
 The app shows "31% chance of empty". That number should come true about 31% of the time. We bucket predictions and compare
 with what happened.""")
-code('''bins = [0, .02, .05, .1, .2, .4, .6, .8, .95, 1.0]
+code('''# Group predictions into buckets and compare the average prediction with how often stations were really empty.
+bins = [0, .02, .05, .1, .2, .4, .6, .8, .95, 1.0]
 cal = (pd.DataFrame({"p": p, "y": y}).assign(bin=lambda x: pd.cut(x.p, bins, include_lowest=True))
        .groupby("bin", observed=True).agg(predicted=("p", "mean"), actual=("y", "mean"), n=("y", "size")))
 fig, ax = plt.subplots(figsize=(5.2, 5))
@@ -140,7 +151,8 @@ cal.round(3)''')
 
 md("""## 7. Choosing the alert threshold
 For stations that have bikes now, how many warnings are right (precision) and how many real run-outs do we catch (recall)?""")
-code('''th_rows = []
+code('''# The app alerts above a threshold. Higher thresholds mean fewer but more reliable alerts; we report the trade-off.
+th_rows = []
 for th in [0.1, 0.2, 0.3, 0.4, 0.5]:
     flag = p[has_bikes] >= th
     th_rows.append({"threshold": th, "alerts": int(flag.sum()),
@@ -163,7 +175,8 @@ plt.tight_layout(); plt.show()''')
 
 md("""## 8. Save for the live app
 Retrain on **all** labeled days so the live model uses everything we have; the scores above are the honest estimate.""")
-code('''final = HistGradientBoostingClassifier(max_iter=300, learning_rate=0.06, max_leaf_nodes=63, random_state=0)
+code('''# Retrain on every labeled day for the live app (more data, more recent). The held-out scores above remain our honest estimate.
+final = HistGradientBoostingClassifier(max_iter=300, learning_rate=0.06, max_leaf_nodes=63, random_state=0)
 final.fit(data[FEATURES], data.empty_future)
 joblib.dump(final, ART / "empty_risk.joblib")
 meta = {"target": "station has 0 bikes 30 minutes later", "features": FEATURES,
