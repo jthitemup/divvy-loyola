@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Will There Be a Divvy Bike? (Loyola)</title>
+<link>https://jthitemup.github.io/divvy-loyola/</link>
+<atom:link href="https://jthitemup.github.io/divvy-loyola/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Every 15 minutes: Divvy stations near Loyola's Lake Shore Campus that are empty or likely to run out within 30 minutes.</description>
+<lastBuildDate>Mon, 30 Nov 2026 17:30:00 +0000</lastBuildDate>
+<item><title>All clear near Loyola (Mon Nov 30, 11:30 AM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 13 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate><guid isPermaLink="false">20261130T1730Z</guid></item>
+</channel></rss>

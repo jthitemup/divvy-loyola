@@ -1,0 +1,94 @@
+{
+  "target": "station has 0 bikes 30 minutes later",
+  "features": [
+    "bikes",
+    "ebikes",
+    "docks",
+    "capacity",
+    "fill",
+    "disabled",
+    "chg_15",
+    "chg_30",
+    "chg_60",
+    "h",
+    "dow",
+    "off_day",
+    "dep_avg",
+    "arr_avg",
+    "net_avg",
+    "dep_avg_next",
+    "arr_avg_next"
+  ],
+  "train": "2026-11-18 to 2026-11-27",
+  "test": "2026-11-27 to 2026-11-30",
+  "test_rows": 396096,
+  "base_rate_has_bikes": 0.004178403129130011,
+  "brier_model": 0.007230418225392643,
+  "brier_empty_now_rule": 0.0077910405558248505,
+  "results": [
+    {
+      "group": "All stations",
+      "method": "Our model",
+      "ROC AUC": 0.9971,
+      "Avg precision": 0.966
+    },
+    {
+      "group": "All stations",
+      "method": "Rule: empty now",
+      "ROC AUC": 0.9617,
+      "Avg precision": 0.866
+    },
+    {
+      "group": "All stations",
+      "method": "Rule: fewer bikes",
+      "ROC AUC": 0.9924,
+      "Avg precision": 0.8888
+    },
+    {
+      "group": "Stations that have bikes now",
+      "method": "Our model",
+      "ROC AUC": 0.9718,
+      "Avg precision": 0.1309
+    },
+    {
+      "group": "Stations that have bikes now",
+      "method": "Rule: fewer bikes",
+      "ROC AUC": 0.9246,
+      "Avg precision": 0.0352
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold": 0.1,
+      "alerts": 9539,
+      "precision": 0.1062,
+      "recall": 0.6473
+    },
+    {
+      "threshold": 0.2,
+      "alerts": 2710,
+      "precision": 0.172,
+      "recall": 0.2978
+    },
+    {
+      "threshold": 0.3,
+      "alerts": 577,
+      "precision": 0.2288,
+      "recall": 0.0843
+    },
+    {
+      "threshold": 0.4,
+      "alerts": 115,
+      "precision": 0.1913,
+      "recall": 0.0141
+    },
+    {
+      "threshold": 0.5,
+      "alerts": 30,
+      "precision": 0.0333,
+      "recall": 0.0006
+    }
+  ],
+  "final_model_trained_through": "2026-11-30 17:00 UTC",
+  "sklearn_version": "1.9.1"
+}

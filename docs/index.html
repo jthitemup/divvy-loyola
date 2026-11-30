@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bike Check Loyola</title>
+<meta name="description" content="Will there be a Divvy bike? Live bikes and 30-minute empty-risk forecasts for stations near Loyola's Lake Shore Campus. A student project.">
+<link rel="alternate" type="application/rss+xml" title="Bike Check Loyola" href="feed.xml">
+<style>
+  :root{--bg:#f9f9f7;--card:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#6f6e69;--line:#e1e0d9;
+        --blue:#2a78d6;--blue-ink:#184f95;--blue-bg:#eaf2fc;--good:#0ca30c;--good-ink:#006300;--good-bg:#e7f5e7;
+        --warn:#fab219;--warn-ink:#7a5200;--warn-bg:#fdf1d6;--crit:#d03b3b;--crit-ink:#9b1f1f;--crit-bg:#fbe3e3}
+  @media (prefers-color-scheme: dark){:root{--bg:#0d0d0d;--card:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--muted:#9a9993;--line:#2c2c2a;
+        --blue:#3987e5;--blue-ink:#9ec5f4;--blue-bg:#14263d;--good-ink:#7fd67f;--good-bg:#12291a;--warn-ink:#f3c766;--warn-bg:#2e2410;
+        --crit-ink:#f19a9a;--crit-bg:#341616}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.4}
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+  header{padding:22px 0 12px}
+  h1{font-size:24px;letter-spacing:-.01em}
+  .sub{font-size:13.5px;color:var(--ink2);margin-top:3px}
+  .notice{font-size:12px;color:var(--muted);margin-top:6px}
+  .stale{color:var(--crit-ink);font-weight:600}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+  .summary{display:flex;gap:10px}
+  .summary .card{flex:1;margin-top:0;text-align:center;padding:12px 8px}
+  .summary b{display:block;font-size:24px}
+  .summary span{font-size:12px;color:var(--ink2)}
+  h2{font-size:15px;margin:22px 0 4px}
+  .hint{font-size:12.5px;color:var(--muted)}
+  .row{display:grid;grid-template-columns:1fr auto;gap:3px 12px;align-items:center;background:var(--card);border:1px solid var(--line);
+       border-radius:14px;padding:12px 14px;margin-top:10px;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit}
+  .row:hover{border-color:var(--blue)}
+  .row:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+  .name{font-size:15px;font-weight:600}
+  .meta{font-size:12.5px;color:var(--ink2)}
+  .num{font-size:24px;font-weight:700;text-align:right;line-height:1;grid-row:span 2}
+  .num small{display:block;font-size:11px;font-weight:500;color:var(--muted)}
+  .badge{font-size:12px;font-weight:600;border-radius:8px;padding:3px 8px;display:inline-flex;gap:6px;align-items:center;width:max-content}
+  .badge i{width:7px;height:7px;border-radius:50%;display:inline-block}
+  .low{background:var(--good-bg);color:var(--good-ink)} .low i{background:var(--good)}
+  .medium{background:var(--warn-bg);color:var(--warn-ink)} .medium i{background:var(--warn)}
+  .high,.empty{background:var(--crit-bg);color:var(--crit-ink)} .high i,.empty i{background:var(--crit)}
+  .closed{background:var(--line);color:var(--ink2)} .closed i{background:var(--muted)}
+  .star{font-size:12px;color:var(--blue-ink)}
+  button.link{background:none;border:0;color:var(--blue-ink);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;margin-top:12px}
+  a{color:var(--blue-ink)}
+  /* detail sheet */
+  .sheet{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:5}
+  .sheet.open{display:flex}
+  .panel{background:var(--bg);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px 28px}
+  .panel h3{font-size:20px;padding-right:40px}
+  .close{float:right;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font:inherit;cursor:pointer;color:var(--ink)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .stat b{font-size:24px;display:block} .stat span{font-size:11.5px;color:var(--ink2)}
+  .hero .big{font-size:38px;font-weight:800}
+  .hero .big.high,.hero .big.empty{background:none;color:var(--crit-ink)} .hero .big.medium{background:none;color:var(--warn-ink)} .hero .big.low{background:none;color:var(--good-ink)}
+  .btn{display:block;text-align:center;background:var(--blue);color:#fff;border-radius:12px;padding:12px;font-weight:600;text-decoration:none;margin-top:12px}
+  .btn2{display:block;text-align:center;border:1px solid var(--blue);color:var(--blue-ink);border-radius:12px;padding:11px;font-weight:600;text-decoration:none;margin-top:8px;background:none;width:100%;font:inherit;cursor:pointer}
+  svg text{font-family:inherit}
+  footer{font-size:12px;color:var(--muted);margin-top:28px;line-height:1.6}
+  details{margin-top:12px} summary{cursor:pointer;font-weight:600;font-size:14px}
+  details p,details li{font-size:13.5px;color:var(--ink2);margin-top:6px} details ul{padding-left:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Will there be a Divvy bike?</h1>
+    <p class="sub">Stations near Loyola's Lake Shore Campus, with the chance each one is empty 30 minutes from now.</p>
+    <p class="notice" id="updated">Loading live data…</p>
+  </header>
+
+  <div class="summary">
+    <div class="card"><b id="sum-ok">–</b><span>nearby stations with bikes</span></div>
+    <div class="card"><b id="sum-risk">–</b><span>empty or high risk</span></div>
+    <div class="card"><b id="sum-ebikes">–</b><span>dockless e-bikes within 10 min walk</span></div>
+  </div>
+
+  <h2>Stations near campus</h2>
+  <p class="hint">Sorted by walking time. Tap a station for its forecast and a backup. Tap ☆ in a station to pin it to the top.</p>
+  <div id="list"></div>
+  <button class="link" id="more"></button>
+
+  <h2>Get alerts</h2>
+  <div class="card">
+    <p class="meta">Every 15 minutes we check the stations within a 20-minute walk of campus.</p>
+    <a class="btn" href="feed.xml">RSS feed (works in any news reader)</a>
+    <a class="btn2" id="discord" href="#" style="display:none">Join the Discord alerts channel</a>
+    <p class="hint" style="margin-top:8px">Alerts fire when a station that still has bikes reaches a 20% or higher chance of being empty within 30 minutes.</p>
+  </div>
+
+  <h2>Tell us what you think</h2>
+  <div class="card">
+    <p class="meta">We're testing this with Loyola riders. Two minutes of feedback helps a lot.</p>
+    <a class="btn2" id="feedback" href="https://github.com/jthitemup/divvy-loyola/issues/new?title=Feedback" target="_blank" rel="noopener">Give feedback</a>
+  </div>
+
+  <details>
+    <summary>How the prediction works</summary>
+    <p>Every 15 minutes a scheduled job saves the bikes and open docks at every Divvy station from Divvy's public live feed. A machine-learning model (gradient-boosted trees) trained on those snapshots, plus each station's usual pickups and returns from June to October 2026 trip history, estimates the chance a station has zero bikes 30 minutes later.</p>
+    <ul id="how-metrics"></ul>
+    <p>Limits: about two weeks of November training data, no weather input yet, and dockless e-bikes are counted but not forecast. A forecast is a probability, not a promise.</p>
+    <p>Code, data and notebooks: <a href="https://github.com/jthitemup/divvy-loyola">github.com/jthitemup/divvy-loyola</a></p>
+  </details>
+
+  <footer>
+    A Loyola University Chicago student project by Jonathan Afari Takyi, Nick and Daniel. Not affiliated with Divvy, Lyft or the City of Chicago.
+    Station data from Divvy's public <a href="https://gbfs.divvybikes.com/gbfs/gbfs.json">GBFS feed</a> and
+    <a href="https://divvybikes.com/system-data">trip history</a>, used under the <a href="https://www.divvybikes.com/data-license-agreement">Divvy Data License Agreement</a>.
+    <br><a href="privacy.html">Privacy policy</a> · <a href="feed.xml">RSS</a>
+  </footer>
+</div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="d-name">
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+// Optional links. Paste a Discord invite to show the button.
+const DISCORD_INVITE = "";
+const NEAR_KM = 1.5;
+
+let DATA = null, showAll = false;
+const $ = id => document.getElementById(id);
+const store = {
+  get(){ try { return JSON.parse(localStorage.getItem("pins") || "[]"); } catch(e){ return []; } },
+  set(v){ try { localStorage.setItem("pins", JSON.stringify(v)); } catch(e){} }
+};
+
+function riskText(s){
+  if (!s.renting) return "Not renting right now";
+  if (s.bikes === 0) return "Empty now";
+  const p = Math.round(s.risk * 100);
+  const word = {low:"Low", medium:"Medium", high:"High"}[s.tier];
+  return `${word} risk of empty in 30 min (${p < 1 ? "<1" : p}%)`;
+}
+function badge(s){ return `<span class="badge ${s.tier}"><i></i>${riskText(s)}</span>`; }
+function esc(t){ return String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function render(){
+  const pins = store.get();
+  const near = DATA.stations.filter(s => s.km <= NEAR_KM);
+  $("sum-ok").textContent = near.filter(s => s.renting && s.bikes > 0).length;
+  $("sum-risk").textContent = near.filter(s => s.tier === "high" || s.tier === "empty").length;
+  $("sum-ebikes").textContent = DATA.dockless_ebikes.within_10_min_walk;
+  let list = showAll ? DATA.stations : near;
+  list = [...list].sort((a,b) => (pins.includes(b.id) - pins.includes(a.id)) || a.km - b.km);
+  $("list").innerHTML = list.map(s => `
+    <button class="row" data-id="${s.id}">
+      <span><span class="name">${pins.includes(s.id) ? '<span class="star">★ </span>' : ""}${esc(s.name)}</span><br>
+        <span class="meta">${s.walk_min} min walk · ${s.docks} open dock${s.docks === 1 ? "" : "s"}</span></span>
+      <span class="num">${s.bikes}<small>bike${s.bikes === 1 ? "" : "s"}</small></span>
+      ${badge(s)}
+    </button>`).join("");
+  $("more").textContent = showAll ? `Show only stations within ${NEAR_KM} km` : `Show all ${DATA.stations.length} stations within 3 km`;
+  document.querySelectorAll(".row").forEach(b => b.onclick = () => openStation(b.dataset.id));
+}
+
+function chart(s){
+  // Past 6 hours (actual) then next hour (expected from usual flow), on one time axis in minutes from now.
+  const past = s.last_6h, fut = s.expected_next_hour;
+  const W = 520, H = 160, L = 30, R = 10, T = 10, B = 24;
+  const xmin = -15 * (past.length - 1), xmax = 60;
+  const ymax = Math.max(4, s.capacity, ...past, ...fut);
+  const X = m => L + (m - xmin) / (xmax - xmin) * (W - L - R);
+  const Y = v => T + (1 - v / ymax) * (H - T - B);
+  const pastPts = past.map((v,i) => `${X(xmin + 15*i)},${Y(v)}`).join(" ");
+  const futPts = fut.map((v,i) => `${X(15*i)},${Y(v)}`).join(" ");
+  const grid = [0, Math.round(ymax/2), ymax].map(v => `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" font-size="11" fill="var(--muted)" text-anchor="end">${v}</text>`).join("");
+  const ticks = [[xmin, `${Math.round(-xmin/60)}h ago`], [0, "now"], [60, "+1h"]].map(([m,l]) => `<text x="${X(m)}" y="${H-6}" font-size="11" fill="var(--muted)" text-anchor="${m===xmin?"start":m===60?"end":"middle"}">${l}</text>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Bikes over the past ${Math.round(-xmin/60)} hours and expected next hour">
+    ${grid}<line x1="${X(0)}" x2="${X(0)}" y1="${T}" y2="${H-B}" stroke="var(--muted)" stroke-dasharray="3 3"/>
+    <polyline points="${pastPts}" fill="none" stroke="var(--blue)" stroke-width="2"/>
+    <polyline points="${futPts}" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="${X(0)}" cy="${Y(s.bikes)}" r="4.5" fill="var(--blue)" stroke="var(--card)" stroke-width="2"/>${ticks}</svg>`;
+}
+
+function openStation(id){
+  const s = DATA.stations.find(x => x.id === id); if (!s) return;
+  const pins = store.get(), pinned = pins.includes(s.id);
+  const p = s.risk == null ? null : Math.round(s.risk * 100);
+  const big = !s.renting ? "Closed" : s.bikes === 0 ? "Empty" : `${p < 1 ? "<1" : p}%`;
+  const backup = s.backup ? DATA.stations.find(x => x.id === s.backup.id) : null;
+  $("panel").innerHTML = `
+    <button class="close" id="close" aria-label="Close">Close</button>
+    <h3 id="d-name">${esc(s.name)}</h3>
+    <p class="meta">${s.walk_min} min walk from campus · capacity ${s.capacity}</p>
+    <div class="stats"><div class="stat"><b>${s.bikes}</b><span>bikes now</span></div>
+      <div class="stat"><b>${s.ebikes}</b><span>of them e-bikes</span></div>
+      <div class="stat"><b>${s.docks}</b><span>open docks</span></div></div>
+    <div class="card hero"><p class="meta">Chance it's empty 30 minutes from now</p>
+      <div class="big ${s.tier}">${big}</div><p class="meta">${riskText(s)}</p></div>
+    <div class="card"><p class="name" style="font-size:13.5px">Bikes: last ${Math.round(s.last_6h.length*15/60)} hours, and the next hour</p>
+      ${chart(s)}<p class="hint">Solid line: actual counts every 15 minutes. Dashed: expected from this station's usual pickups and returns.</p></div>
+    ${backup ? `<div class="card"><p class="name" style="font-size:13.5px">Backup if it's empty</p>
+      <p class="meta">${esc(backup.name)} · ${backup.bikes} bikes · ${riskText(backup).toLowerCase()} · +${s.backup.extra_walk_min} min walk</p></div>` : ""}
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lon}&travelmode=walking">Walking directions</a>
+    <button class="btn2" id="pin">${pinned ? "★ Unpin this station" : "☆ Pin to the top of my list"}</button>`;
+  $("sheet").classList.add("open");
+  $("close").onclick = closeSheet; $("close").focus();
+  $("pin").onclick = () => { const v = store.get(); store.set(pinned ? v.filter(x => x !== s.id) : [...v, s.id]); closeSheet(); render(); };
+}
+function closeSheet(){ $("sheet").classList.remove("open"); }
+$("sheet").onclick = e => { if (e.target.id === "sheet") closeSheet(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
+$("more").onclick = () => { showAll = !showAll; render(); };
+if (DISCORD_INVITE) { $("discord").href = DISCORD_INVITE; $("discord").style.display = "block"; }
+
+async function load(){
+  try {
+    const r = await fetch(`data/live.json?t=${Date.now()}`, {cache: "no-store"});
+    DATA = await r.json();
+  } catch(e) { $("updated").textContent = "Could not load live data. Try refreshing."; return; }
+  const t = new Date(DATA.updated_utc), mins = Math.round((Date.now() - t) / 60000);
+  const clock = t.toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/Chicago"});
+  $("updated").innerHTML = `Updated ${clock} Chicago time (${mins} min ago). Refreshes every 15 minutes.` +
+    (mins > 45 ? ` <span class="stale">Data is older than usual.</span>` : "");
+  const m = DATA.model;
+  $("how-metrics").innerHTML = `<li>Tested on ${esc(m.test_period)}, days the model never saw: ranking quality (ROC AUC) ${m.roc_auc.toFixed(3)}.</li>
+    <li>For stations that still have bikes, it finds the ones about to run out ${(m.avg_precision_has_bikes / m.avg_precision_rule).toFixed(1)}× better than a simple "fewest bikes" rule (average precision ${m.avg_precision_has_bikes.toFixed(3)} vs ${m.avg_precision_rule.toFixed(3)}).</li>`;
+  render();
+}
+load(); setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
