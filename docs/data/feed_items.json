@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261201T2145Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Tue Dec 1, 3:45 PM)",
+  "body": "Clark St & Columbia Ave: 0 bikes, 76% chance empty in 30 min",
+  "date": "Tue, 01 Dec 2026 21:45:00 +0000"
+ },
+ {
   "guid": "20261201T2130Z",
   "title": "1 station(s) near Loyola empty or at high risk (Tue Dec 1, 3:30 PM)",
   "body": "Clark St & Columbia Ave: 0 bikes, 73% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Tue Dec 1, 4:45 AM)",
   "body": "All 13 stations within 1.5 km have bikes and low risk.",
   "date": "Tue, 01 Dec 2026 10:45:00 +0000"
- },
- {
-  "guid": "20261201T1030Z",
-  "title": "All clear near Loyola (Tue Dec 1, 4:30 AM)",
-  "body": "All 13 stations within 1.5 km have bikes and low risk.",
-  "date": "Tue, 01 Dec 2026 10:30:00 +0000"
  }
 ]
