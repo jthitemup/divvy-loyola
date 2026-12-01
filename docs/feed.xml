@@ -4,7 +4,8 @@
 <link>https://jthitemup.github.io/divvy-loyola/</link>
 <atom:link href="https://jthitemup.github.io/divvy-loyola/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every 15 minutes: Divvy stations near Loyola's Lake Shore Campus that are empty or likely to run out within 30 minutes.</description>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:15:00 +0000</lastBuildDate>
+<item><title>All clear near Loyola (Mon Nov 30, 6:15 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Tue, 01 Dec 2026 00:15:00 +0000</pubDate><guid isPermaLink="false">20261201T0015Z</guid></item>
 <item><title>All clear near Loyola (Mon Nov 30, 6:00 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid isPermaLink="false">20261201T0000Z</guid></item>
 <item><title>All clear near Loyola (Mon Nov 30, 5:45 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 23:45:00 +0000</pubDate><guid isPermaLink="false">20261130T2345Z</guid></item>
 <item><title>All clear near Loyola (Mon Nov 30, 5:30 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 23:30:00 +0000</pubDate><guid isPermaLink="false">20261130T2330Z</guid></item>
@@ -28,5 +29,4 @@
 <item><title>All clear near Loyola (Mon Nov 30, 1:00 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate><guid isPermaLink="false">20261130T1900Z</guid></item>
 <item><title>All clear near Loyola (Mon Nov 30, 12:45 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 18:45:00 +0000</pubDate><guid isPermaLink="false">20261130T1845Z</guid></item>
 <item><title>All clear near Loyola (Mon Nov 30, 12:30 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 18:30:00 +0000</pubDate><guid isPermaLink="false">20261130T1830Z</guid></item>
-<item><title>All clear near Loyola (Mon Nov 30, 12:15 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 13 stations within 1.5 km have bikes and low risk.</description><pubDate>Mon, 30 Nov 2026 18:15:00 +0000</pubDate><guid isPermaLink="false">20261130T1815Z</guid></item>
 </channel></rss>
