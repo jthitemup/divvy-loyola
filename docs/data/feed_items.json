@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261204T1445Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 4, 8:45 AM)",
+  "body": "Broadway & Granville Ave: 1 bikes, 21% chance empty in 30 min",
+  "date": "Fri, 04 Dec 2026 14:45:00 +0000"
+ },
+ {
   "guid": "20261204T1430Z",
   "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 4, 8:30 AM)",
   "body": "Broadway & Granville Ave: 1 bikes, 21% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 4, 3:00 AM)",
   "body": "Broadway & Granville Ave: 0 bikes, 98% chance empty in 30 min",
   "date": "Fri, 04 Dec 2026 09:00:00 +0000"
- },
- {
-  "guid": "20261204T0845Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 4, 2:45 AM)",
-  "body": "Broadway & Granville Ave: 0 bikes, 95% chance empty in 30 min",
-  "date": "Fri, 04 Dec 2026 08:45:00 +0000"
  }
 ]
