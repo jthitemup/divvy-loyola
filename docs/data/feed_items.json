@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261205T1115Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 5:15 AM)",
+  "body": "Broadway & Thorndale Ave: 0 bikes, 98% chance empty in 30 min",
+  "date": "Sat, 05 Dec 2026 11:15:00 +0000"
+ },
+ {
   "guid": "20261205T1100Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 5:00 AM)",
   "body": "Broadway & Thorndale Ave: 0 bikes, 98% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Fri Dec 4, 11:30 PM)",
   "body": "Broadway & Thorndale Ave: 0 bikes, 90% chance empty in 30 min | Granville Ave & Clark St: 0 bikes, 84% chance empty in 30 min",
   "date": "Sat, 05 Dec 2026 05:30:00 +0000"
- },
- {
-  "guid": "20261205T0515Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 4, 11:15 PM)",
-  "body": "Broadway & Thorndale Ave: 0 bikes, 90% chance empty in 30 min",
-  "date": "Sat, 05 Dec 2026 05:15:00 +0000"
  }
 ]
