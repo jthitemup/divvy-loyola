@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261205T1745Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 11:45 AM)",
+  "body": "Clark St & Elmdale Ave: 0 bikes, 88% chance empty in 30 min",
+  "date": "Sat, 05 Dec 2026 17:45:00 +0000"
+ },
+ {
   "guid": "20261205T1730Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 11:30 AM)",
   "body": "Clark St & Elmdale Ave: 0 bikes, 88% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 6:00 AM)",
   "body": "Broadway & Thorndale Ave: 0 bikes, 96% chance empty in 30 min",
   "date": "Sat, 05 Dec 2026 12:00:00 +0000"
- },
- {
-  "guid": "20261205T1145Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 5, 5:45 AM)",
-  "body": "Broadway & Thorndale Ave: 0 bikes, 98% chance empty in 30 min",
-  "date": "Sat, 05 Dec 2026 11:45:00 +0000"
  }
 ]
