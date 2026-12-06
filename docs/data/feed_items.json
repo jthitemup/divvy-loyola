@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261206T0645Z",
+  "title": "All clear near Loyola (Sun Dec 6, 12:45 AM)",
+  "body": "All 14 stations within 1.5 km have bikes and low risk.",
+  "date": "Sun, 06 Dec 2026 06:45:00 +0000"
+ },
+ {
   "guid": "20261206T0630Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 6, 12:30 AM)",
   "body": "Sheridan Rd & Greenleaf Ave: 0 bikes, 88% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 5, 7:00 PM)",
   "body": "Broadway & Thorndale Ave: 0 bikes, 60% chance empty in 30 min | Granville Ave & Clark St: 0 bikes, 82% chance empty in 30 min",
   "date": "Sun, 06 Dec 2026 01:00:00 +0000"
- },
- {
-  "guid": "20261206T0045Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 5, 6:45 PM)",
-  "body": "Broadway & Thorndale Ave: 1 bikes, 25% chance empty in 30 min | Granville Ave & Clark St: 0 bikes, 79% chance empty in 30 min",
-  "date": "Sun, 06 Dec 2026 00:45:00 +0000"
  }
 ]
