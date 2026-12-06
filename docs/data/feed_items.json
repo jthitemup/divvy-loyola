@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261206T2045Z",
+  "title": "2 station(s) near Loyola empty or at high risk (Sun Dec 6, 2:45 PM)",
+  "body": "Clark St & Schreiber Ave: 0 bikes, 84% chance empty in 30 min | Clark St & Elmdale Ave: 0 bikes, 84% chance empty in 30 min",
+  "date": "Sun, 06 Dec 2026 20:45:00 +0000"
+ },
+ {
   "guid": "20261206T2030Z",
   "title": "2 station(s) near Loyola empty or at high risk (Sun Dec 6, 2:30 PM)",
   "body": "Clark St & Schreiber Ave: 0 bikes, 84% chance empty in 30 min | Clark St & Elmdale Ave: 0 bikes, 84% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Sun Dec 6, 9:00 AM)",
   "body": "Clark St & Schreiber Ave: 0 bikes, 93% chance empty in 30 min | Clark St & Elmdale Ave: 0 bikes, 88% chance empty in 30 min",
   "date": "Sun, 06 Dec 2026 15:00:00 +0000"
- },
- {
-  "guid": "20261206T1445Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Sun Dec 6, 8:45 AM)",
-  "body": "Clark St & Schreiber Ave: 0 bikes, 92% chance empty in 30 min | Clark St & Elmdale Ave: 0 bikes, 87% chance empty in 30 min",
-  "date": "Sun, 06 Dec 2026 14:45:00 +0000"
  }
 ]
