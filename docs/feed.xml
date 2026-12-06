@@ -4,7 +4,8 @@
 <link>https://jthitemup.github.io/divvy-loyola/</link>
 <atom:link href="https://jthitemup.github.io/divvy-loyola/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every 15 minutes: Divvy stations near Loyola's Lake Shore Campus that are empty or likely to run out within 30 minutes.</description>
-<lastBuildDate>Sun, 06 Dec 2026 10:15:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 10:30:00 +0000</lastBuildDate>
+<item><title>All clear near Loyola (Sun Dec 6, 4:30 AM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Sun, 06 Dec 2026 10:30:00 +0000</pubDate><guid isPermaLink="false">20261206T1030Z</guid></item>
 <item><title>All clear near Loyola (Sun Dec 6, 4:15 AM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Sun, 06 Dec 2026 10:15:00 +0000</pubDate><guid isPermaLink="false">20261206T1015Z</guid></item>
 <item><title>All clear near Loyola (Sun Dec 6, 4:00 AM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate><guid isPermaLink="false">20261206T1000Z</guid></item>
 <item><title>All clear near Loyola (Sun Dec 6, 3:45 AM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Sun, 06 Dec 2026 09:45:00 +0000</pubDate><guid isPermaLink="false">20261206T0945Z</guid></item>
@@ -28,5 +29,4 @@
 <item><title>1 station(s) near Loyola empty or at high risk (Sat Dec 5, 11:15 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Sheridan Rd &amp; Greenleaf Ave: 0 bikes, 86% chance empty in 30 min</description><pubDate>Sun, 06 Dec 2026 05:15:00 +0000</pubDate><guid isPermaLink="false">20261206T0515Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Sat Dec 5, 11:00 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Sheridan Rd &amp; Greenleaf Ave: 0 bikes, 86% chance empty in 30 min</description><pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate><guid isPermaLink="false">20261206T0500Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Sat Dec 5, 10:45 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Sheridan Rd &amp; Greenleaf Ave: 0 bikes, 87% chance empty in 30 min</description><pubDate>Sun, 06 Dec 2026 04:45:00 +0000</pubDate><guid isPermaLink="false">20261206T0445Z</guid></item>
-<item><title>1 station(s) near Loyola empty or at high risk (Sat Dec 5, 10:30 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Sheridan Rd &amp; Greenleaf Ave: 0 bikes, 87% chance empty in 30 min</description><pubDate>Sun, 06 Dec 2026 04:30:00 +0000</pubDate><guid isPermaLink="false">20261206T0430Z</guid></item>
 </channel></rss>
