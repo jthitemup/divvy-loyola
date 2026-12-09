@@ -4,7 +4,8 @@
 <link>https://jthitemup.github.io/divvy-loyola/</link>
 <atom:link href="https://jthitemup.github.io/divvy-loyola/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every 15 minutes: Divvy stations near Loyola's Lake Shore Campus that are empty or likely to run out within 30 minutes.</description>
-<lastBuildDate>Wed, 09 Dec 2026 05:30:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:45:00 +0000</lastBuildDate>
+<item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 11:45 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Granville Ave: 0 bikes, 89% chance empty in 30 min</description><pubDate>Wed, 09 Dec 2026 05:45:00 +0000</pubDate><guid isPermaLink="false">20261209T0545Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 11:30 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Granville Ave: 0 bikes, 89% chance empty in 30 min</description><pubDate>Wed, 09 Dec 2026 05:30:00 +0000</pubDate><guid isPermaLink="false">20261209T0530Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 11:15 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Granville Ave: 0 bikes, 89% chance empty in 30 min</description><pubDate>Wed, 09 Dec 2026 05:15:00 +0000</pubDate><guid isPermaLink="false">20261209T0515Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 11:00 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Granville Ave: 0 bikes, 89% chance empty in 30 min</description><pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate><guid isPermaLink="false">20261209T0500Z</guid></item>
@@ -28,5 +29,4 @@
 <item><title>All clear near Loyola (Tue Dec 8, 6:30 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate><guid isPermaLink="false">20261209T0030Z</guid></item>
 <item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 6:15 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Granville Ave: 0 bikes, 52% chance empty in 30 min</description><pubDate>Wed, 09 Dec 2026 00:15:00 +0000</pubDate><guid isPermaLink="false">20261209T0015Z</guid></item>
 <item><title>All clear near Loyola (Tue Dec 8, 6:00 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>All 14 stations within 1.5 km have bikes and low risk.</description><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid isPermaLink="false">20261209T0000Z</guid></item>
-<item><title>1 station(s) near Loyola empty or at high risk (Tue Dec 8, 5:45 PM)</title><link>https://jthitemup.github.io/divvy-loyola/</link><description>Broadway &amp; Thorndale Ave: 1 bikes, 21% chance empty in 30 min</description><pubDate>Tue, 08 Dec 2026 23:45:00 +0000</pubDate><guid isPermaLink="false">20261208T2345Z</guid></item>
 </channel></rss>
