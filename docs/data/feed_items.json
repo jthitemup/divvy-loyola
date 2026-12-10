@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261210T1315Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 10, 7:15 AM)",
+  "body": "Clark St & Schreiber Ave: 1 bikes, 25% chance empty in 30 min",
+  "date": "Thu, 10 Dec 2026 13:15:00 +0000"
+ },
+ {
   "guid": "20261210T1300Z",
   "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 10, 7:00 AM)",
   "body": "Clark St & Schreiber Ave: 1 bikes, 25% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Thu Dec 10, 1:30 AM)",
   "body": "All 13 stations within 1.5 km have bikes and low risk.",
   "date": "Thu, 10 Dec 2026 07:30:00 +0000"
- },
- {
-  "guid": "20261210T0715Z",
-  "title": "All clear near Loyola (Thu Dec 10, 1:15 AM)",
-  "body": "All 13 stations within 1.5 km have bikes and low risk.",
-  "date": "Thu, 10 Dec 2026 07:15:00 +0000"
  }
 ]
