@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261212T0100Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 11, 7:00 PM)",
+  "body": "Glenwood Ave & Ardmore Ave: 0 bikes, 87% chance empty in 30 min",
+  "date": "Sat, 12 Dec 2026 01:00:00 +0000"
+ },
+ {
   "guid": "20261212T0045Z",
   "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 11, 6:45 PM)",
   "body": "Glenwood Ave & Ardmore Ave: 0 bikes, 86% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 11, 1:15 PM)",
   "body": "Glenwood Ave & Morse Ave: 0 bikes, 75% chance empty in 30 min",
   "date": "Fri, 11 Dec 2026 19:15:00 +0000"
- },
- {
-  "guid": "20261211T1900Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Fri Dec 11, 1:00 PM)",
-  "body": "Glenwood Ave & Morse Ave: 0 bikes, 75% chance empty in 30 min",
-  "date": "Fri, 11 Dec 2026 19:00:00 +0000"
  }
 ]
