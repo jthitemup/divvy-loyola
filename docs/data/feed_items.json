@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261214T2345Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Mon Dec 14, 5:45 PM)",
+  "body": "Glenwood Ave & Ardmore Ave: 0 bikes, 89% chance empty in 30 min",
+  "date": "Mon, 14 Dec 2026 23:45:00 +0000"
+ },
+ {
   "guid": "20261214T2330Z",
   "title": "1 station(s) near Loyola empty or at high risk (Mon Dec 14, 5:30 PM)",
   "body": "Glenwood Ave & Ardmore Ave: 0 bikes, 89% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Mon Dec 14, 12:00 PM)",
   "body": "Granville Ave & Clark St: 0 bikes, 87% chance empty in 30 min | Clark St & Columbia Ave: 0 bikes, 89% chance empty in 30 min",
   "date": "Mon, 14 Dec 2026 18:00:00 +0000"
- },
- {
-  "guid": "20261214T1745Z",
-  "title": "3 station(s) near Loyola empty or at high risk (Mon Dec 14, 11:45 AM)",
-  "body": "Granville Ave & Clark St: 0 bikes, 90% chance empty in 30 min | Glenwood Ave & Morse Ave: 1 bikes, 21% chance empty in 30 min | Clark St & Columbia Ave: 0 bikes, 93% chance empty in 30 min",
-  "date": "Mon, 14 Dec 2026 17:45:00 +0000"
  }
 ]
