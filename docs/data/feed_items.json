@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261215T0345Z",
+  "title": "All clear near Loyola (Mon Dec 14, 9:45 PM)",
+  "body": "All 14 stations within 1.5 km have bikes and low risk.",
+  "date": "Tue, 15 Dec 2026 03:45:00 +0000"
+ },
+ {
   "guid": "20261215T0330Z",
   "title": "All clear near Loyola (Mon Dec 14, 9:30 PM)",
   "body": "All 14 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Mon Dec 14, 4:00 PM)",
   "body": "Broadway & Thorndale Ave: 1 bikes, 25% chance empty in 30 min | Glenwood Ave & Ardmore Ave: 0 bikes, 86% chance empty in 30 min",
   "date": "Mon, 14 Dec 2026 22:00:00 +0000"
- },
- {
-  "guid": "20261214T2145Z",
-  "title": "3 station(s) near Loyola empty or at high risk (Mon Dec 14, 3:45 PM)",
-  "body": "Broadway & Thorndale Ave: 1 bikes, 22% chance empty in 30 min | Glenwood Ave & Morse Ave: 1 bikes, 26% chance empty in 30 min | Glenwood Ave & Ardmore Ave: 0 bikes, 90% chance empty in 30 min",
-  "date": "Mon, 14 Dec 2026 21:45:00 +0000"
  }
 ]
