@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261216T0730Z",
+  "title": "All clear near Loyola (Wed Dec 16, 1:30 AM)",
+  "body": "All 14 stations within 1.5 km have bikes and low risk.",
+  "date": "Wed, 16 Dec 2026 07:30:00 +0000"
+ },
+ {
   "guid": "20261216T0200Z",
   "title": "1 station(s) near Loyola empty or at high risk (Tue Dec 15, 8:00 PM)",
   "body": "Sheridan Rd & Greenleaf Ave: 0 bikes, 86% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Tue Dec 15, 2:30 PM)",
   "body": "All 14 stations within 1.5 km have bikes and low risk.",
   "date": "Tue, 15 Dec 2026 20:30:00 +0000"
- },
- {
-  "guid": "20261215T2015Z",
-  "title": "All clear near Loyola (Tue Dec 15, 2:15 PM)",
-  "body": "All 14 stations within 1.5 km have bikes and low risk.",
-  "date": "Tue, 15 Dec 2026 20:15:00 +0000"
  }
 ]
