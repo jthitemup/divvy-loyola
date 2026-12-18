@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261218T0030Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 17, 6:30 PM)",
+  "body": "Lakefront Trail - North Trailhead: 0 bikes, 95% chance empty in 30 min",
+  "date": "Fri, 18 Dec 2026 00:30:00 +0000"
+ },
+ {
   "guid": "20261218T0015Z",
   "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 17, 6:15 PM)",
   "body": "Lakefront Trail - North Trailhead: 0 bikes, 95% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Thu Dec 17, 1:00 PM)",
   "body": "All 14 stations within 1.5 km have bikes and low risk.",
   "date": "Thu, 17 Dec 2026 19:00:00 +0000"
- },
- {
-  "guid": "20261217T1845Z",
-  "title": "All clear near Loyola (Thu Dec 17, 12:45 PM)",
-  "body": "All 14 stations within 1.5 km have bikes and low risk.",
-  "date": "Thu, 17 Dec 2026 18:45:00 +0000"
  }
 ]
