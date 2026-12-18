@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261218T0145Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 17, 7:45 PM)",
+  "body": "Lakefront Trail - North Trailhead: 0 bikes, 95% chance empty in 30 min",
+  "date": "Fri, 18 Dec 2026 01:45:00 +0000"
+ },
+ {
   "guid": "20261218T0130Z",
   "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 17, 7:30 PM)",
   "body": "Lakefront Trail - North Trailhead: 0 bikes, 95% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Thu Dec 17, 2:15 PM)",
   "body": "Granville Ave & Clark St: 0 bikes, 78% chance empty in 30 min",
   "date": "Thu, 17 Dec 2026 20:15:00 +0000"
- },
- {
-  "guid": "20261217T2000Z",
-  "title": "All clear near Loyola (Thu Dec 17, 2:00 PM)",
-  "body": "All 14 stations within 1.5 km have bikes and low risk.",
-  "date": "Thu, 17 Dec 2026 20:00:00 +0000"
  }
 ]
