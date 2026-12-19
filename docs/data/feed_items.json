@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261219T0845Z",
+  "title": "All clear near Loyola (Sat Dec 19, 2:45 AM)",
+  "body": "All 15 stations within 1.5 km have bikes and low risk.",
+  "date": "Sat, 19 Dec 2026 08:45:00 +0000"
+ },
+ {
   "guid": "20261219T0830Z",
   "title": "All clear near Loyola (Sat Dec 19, 2:30 AM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Fri Dec 18, 9:00 PM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
   "date": "Sat, 19 Dec 2026 03:00:00 +0000"
- },
- {
-  "guid": "20261219T0245Z",
-  "title": "All clear near Loyola (Fri Dec 18, 8:45 PM)",
-  "body": "All 15 stations within 1.5 km have bikes and low risk.",
-  "date": "Sat, 19 Dec 2026 02:45:00 +0000"
  }
 ]
