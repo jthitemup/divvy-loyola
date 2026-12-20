@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261220T1200Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 20, 6:00 AM)",
+  "body": "Broadway & Thorndale Ave: 0 bikes, 96% chance empty in 30 min",
+  "date": "Sun, 20 Dec 2026 12:00:00 +0000"
+ },
+ {
   "guid": "20261220T1145Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 20, 5:45 AM)",
   "body": "Broadway & Thorndale Ave: 0 bikes, 98% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Sat Dec 19, 7:00 PM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
   "date": "Sun, 20 Dec 2026 01:00:00 +0000"
- },
- {
-  "guid": "20261220T0045Z",
-  "title": "All clear near Loyola (Sat Dec 19, 6:45 PM)",
-  "body": "All 15 stations within 1.5 km have bikes and low risk.",
-  "date": "Sun, 20 Dec 2026 00:45:00 +0000"
  }
 ]
