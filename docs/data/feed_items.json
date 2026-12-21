@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261221T0015Z",
+  "title": "All clear near Loyola (Sun Dec 20, 6:15 PM)",
+  "body": "All 15 stations within 1.5 km have bikes and low risk.",
+  "date": "Mon, 21 Dec 2026 00:15:00 +0000"
+ },
+ {
   "guid": "20261221T0000Z",
   "title": "All clear near Loyola (Sun Dec 20, 6:00 PM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 20, 12:30 PM)",
   "body": "Clark St & Elmdale Ave: 0 bikes, 80% chance empty in 30 min",
   "date": "Sun, 20 Dec 2026 18:30:00 +0000"
- },
- {
-  "guid": "20261220T1815Z",
-  "title": "All clear near Loyola (Sun Dec 20, 12:15 PM)",
-  "body": "All 15 stations within 1.5 km have bikes and low risk.",
-  "date": "Sun, 20 Dec 2026 18:15:00 +0000"
  }
 ]
