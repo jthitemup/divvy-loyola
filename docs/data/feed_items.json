@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261226T2130Z",
+  "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 26, 3:30 PM)",
+  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 89% chance empty in 30 min | Clark St & Columbia Ave: 0 bikes, 76% chance empty in 30 min",
+  "date": "Sat, 26 Dec 2026 21:30:00 +0000"
+ },
+ {
   "guid": "20261226T2115Z",
   "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 26, 3:15 PM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 89% chance empty in 30 min | Clark St & Columbia Ave: 0 bikes, 76% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 4:30 AM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 98% chance empty in 30 min",
   "date": "Sat, 26 Dec 2026 10:30:00 +0000"
- },
- {
-  "guid": "20261226T1015Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 4:15 AM)",
-  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 98% chance empty in 30 min",
-  "date": "Sat, 26 Dec 2026 10:15:00 +0000"
  }
 ]
