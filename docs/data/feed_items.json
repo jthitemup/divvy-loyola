@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261227T0115Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 7:15 PM)",
+  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 91% chance empty in 30 min",
+  "date": "Sun, 27 Dec 2026 01:15:00 +0000"
+ },
+ {
   "guid": "20261227T0100Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 7:00 PM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 91% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 8:15 AM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 95% chance empty in 30 min",
   "date": "Sat, 26 Dec 2026 14:15:00 +0000"
- },
- {
-  "guid": "20261226T1400Z",
-  "title": "1 station(s) near Loyola empty or at high risk (Sat Dec 26, 8:00 AM)",
-  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 95% chance empty in 30 min",
-  "date": "Sat, 26 Dec 2026 14:00:00 +0000"
  }
 ]
