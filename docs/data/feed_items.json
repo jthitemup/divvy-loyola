@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261227T1115Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 27, 5:15 AM)",
+  "body": "Winthrop Ave & Sheridan Rd: 0 bikes, 98% chance empty in 30 min",
+  "date": "Sun, 27 Dec 2026 11:15:00 +0000"
+ },
+ {
   "guid": "20261227T1100Z",
   "title": "1 station(s) near Loyola empty or at high risk (Sun Dec 27, 5:00 AM)",
   "body": "Winthrop Ave & Sheridan Rd: 0 bikes, 98% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 26, 11:30 PM)",
   "body": "Winthrop Ave & Sheridan Rd: 0 bikes, 89% chance empty in 30 min | Sheridan Rd & Loyola Ave: 0 bikes, 97% chance empty in 30 min",
   "date": "Sun, 27 Dec 2026 05:30:00 +0000"
- },
- {
-  "guid": "20261227T0515Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Sat Dec 26, 11:15 PM)",
-  "body": "Winthrop Ave & Sheridan Rd: 0 bikes, 89% chance empty in 30 min | Sheridan Rd & Loyola Ave: 0 bikes, 97% chance empty in 30 min",
-  "date": "Sun, 27 Dec 2026 05:15:00 +0000"
  }
 ]
