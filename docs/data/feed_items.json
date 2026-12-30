@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261230T1345Z",
+  "title": "1 station(s) near Loyola empty or at high risk (Wed Dec 30, 7:45 AM)",
+  "body": "Glenwood Ave & Devon Ave: 0 bikes, 93% chance empty in 30 min",
+  "date": "Wed, 30 Dec 2026 13:45:00 +0000"
+ },
+ {
   "guid": "20261230T1330Z",
   "title": "2 station(s) near Loyola empty or at high risk (Wed Dec 30, 7:30 AM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 78% chance empty in 30 min | Glenwood Ave & Devon Ave: 0 bikes, 91% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "All clear near Loyola (Wed Dec 30, 2:00 AM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
   "date": "Wed, 30 Dec 2026 08:00:00 +0000"
- },
- {
-  "guid": "20261230T0745Z",
-  "title": "All clear near Loyola (Wed Dec 30, 1:45 AM)",
-  "body": "All 15 stations within 1.5 km have bikes and low risk.",
-  "date": "Wed, 30 Dec 2026 07:45:00 +0000"
  }
 ]
