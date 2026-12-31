@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20261231T0515Z",
+  "title": "All clear near Loyola (Wed Dec 30, 11:15 PM)",
+  "body": "All 15 stations within 1.5 km have bikes and low risk.",
+  "date": "Thu, 31 Dec 2026 05:15:00 +0000"
+ },
+ {
   "guid": "20261231T0501Z",
   "title": "All clear near Loyola (Wed Dec 30, 11:01 PM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "3 station(s) near Loyola empty or at high risk (Wed Dec 30, 5:45 PM)",
   "body": "Broadway & Granville Ave: 1 bikes, 25% chance empty in 30 min | Glenwood Ave & Devon Ave: 0 bikes, 70% chance empty in 30 min | Sheridan Rd & Greenleaf Ave: 0 bikes, 73% chance empty in 30 min",
   "date": "Wed, 30 Dec 2026 23:45:00 +0000"
- },
- {
-  "guid": "20261230T2331Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Wed Dec 30, 5:31 PM)",
-  "body": "Broadway & Granville Ave: 1 bikes, 25% chance empty in 30 min | Sheridan Rd & Greenleaf Ave: 0 bikes, 73% chance empty in 30 min",
-  "date": "Wed, 30 Dec 2026 23:31:00 +0000"
  }
 ]
