@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20270101T1900Z",
+  "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 1:00 PM)",
+  "body": "Broadway & Granville Ave: 0 bikes, 57% chance empty in 30 min | Glenwood Ave & Devon Ave: 1 bikes, 22% chance empty in 30 min",
+  "date": "Fri, 01 Jan 2027 19:00:00 +0000"
+ },
+ {
   "guid": "20270101T1845Z",
   "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 12:45 PM)",
   "body": "Broadway & Granville Ave: 0 bikes, 64% chance empty in 30 min | Broadway & Thorndale Ave: 0 bikes, 66% chance empty in 30 min",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 7:15 AM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 79% chance empty in 30 min | Broadway & Granville Ave: 0 bikes, 78% chance empty in 30 min",
   "date": "Fri, 01 Jan 2027 13:15:00 +0000"
- },
- {
-  "guid": "20270101T1300Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 7:00 AM)",
-  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 79% chance empty in 30 min | Broadway & Granville Ave: 0 bikes, 78% chance empty in 30 min",
-  "date": "Fri, 01 Jan 2027 13:00:00 +0000"
  }
 ]
