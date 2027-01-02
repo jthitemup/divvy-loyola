@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20270102T0930Z",
+  "title": "All clear near Loyola (Sat Jan 2, 3:30 AM)",
+  "body": "All 15 stations within 1.5 km have bikes and low risk.",
+  "date": "Sat, 02 Jan 2027 09:30:00 +0000"
+ },
+ {
   "guid": "20270102T0915Z",
   "title": "All clear near Loyola (Sat Jan 2, 3:15 AM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 4:30 PM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 91% chance empty in 30 min | Broadway & Thorndale Ave: 0 bikes, 48% chance empty in 30 min",
   "date": "Fri, 01 Jan 2027 22:30:00 +0000"
- },
- {
-  "guid": "20270101T2215Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 4:15 PM)",
-  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 91% chance empty in 30 min | Broadway & Thorndale Ave: 0 bikes, 48% chance empty in 30 min",
-  "date": "Fri, 01 Jan 2027 22:15:00 +0000"
  }
 ]
