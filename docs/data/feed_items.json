@@ -1,5 +1,11 @@
 [
  {
+  "guid": "20270102T1000Z",
+  "title": "All clear near Loyola (Sat Jan 2, 4:00 AM)",
+  "body": "All 15 stations within 1.5 km have bikes and low risk.",
+  "date": "Sat, 02 Jan 2027 10:00:00 +0000"
+ },
+ {
   "guid": "20270102T0945Z",
   "title": "All clear near Loyola (Sat Jan 2, 3:45 AM)",
   "body": "All 15 stations within 1.5 km have bikes and low risk.",
@@ -136,11 +142,5 @@
   "title": "3 station(s) near Loyola empty or at high risk (Fri Jan 1, 5:00 PM)",
   "body": "Sheridan Rd & Loyola Ave: 0 bikes, 90% chance empty in 30 min | Glenwood Ave & Devon Ave: 0 bikes, 63% chance empty in 30 min | Glenwood Ave & Morse Ave: 6 bikes, 25% chance empty in 30 min",
   "date": "Fri, 01 Jan 2027 23:00:00 +0000"
- },
- {
-  "guid": "20270101T2245Z",
-  "title": "2 station(s) near Loyola empty or at high risk (Fri Jan 1, 4:45 PM)",
-  "body": "Sheridan Rd & Loyola Ave: 0 bikes, 91% chance empty in 30 min | Glenwood Ave & Devon Ave: 0 bikes, 62% chance empty in 30 min",
-  "date": "Fri, 01 Jan 2027 22:45:00 +0000"
  }
 ]
